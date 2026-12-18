@@ -7,7 +7,7 @@ on:
 
 jobs:
   build:
-    runs-on: android-latest
+    runs-on: ubuntu-slim
     steps:
       - name: Get the code
         uses: actions/checkout@v4
